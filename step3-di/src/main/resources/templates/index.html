@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>온보딩 게시판</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1>온보딩 게시판 (단계 3)</h1>
+<!-- ${loginMessage}는 TemplateView가 모델 값으로 바꾼다 -->
+<p>${loginMessage}</p>
+<nav>
+    <a href="/users/signup">회원가입</a>
+    <a href="/login">로그인</a>
+    <a href="/users/me">내 정보(JSON)</a>
+    <a href="/articles">글 목록(JSON)</a>
+    <a href="/articles/new">글쓰기</a>
+</nav>
+<form method="post" action="/logout" style="margin-top:16px">
+    <button type="submit">로그아웃</button>
+</form>
+</body>
+</html>

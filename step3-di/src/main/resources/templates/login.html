@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>로그인</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1>로그인</h1>
+<!-- method="post": 폼 값을 바디에 userId=...&password=... 형식(x-www-form-urlencoded)으로 담아 보낸다 -->
+<form method="post" action="/login">
+    <input name="userId" placeholder="아이디" required>
+    <input name="password" type="password" placeholder="비밀번호" required>
+    <button type="submit">로그인</button>
+</form>
+<p><a href="/">처음으로</a></p>
+</body>
+</html>
