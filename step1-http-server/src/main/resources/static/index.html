@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>온보딩 게시판</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1>온보딩 게시판 (단계 1)</h1>
+<p>소켓으로 직접 만든 HTTP 서버가 응답한 화면입니다.</p>
+<nav>
+    <a href="/users/signup">회원가입</a>
+    <a href="/login">로그인</a>
+    <a href="/users/me">내 정보(JSON)</a>
+    <a href="/articles">글 목록(JSON)</a>
+    <a href="/articles/new">글쓰기</a>
+</nav>
+<!-- 로그아웃은 상태를 바꾸는 요청이므로 링크(GET)가 아니라 폼(POST)으로 보낸다 -->
+<form method="post" action="/logout" style="margin-top:16px">
+    <button type="submit">로그아웃</button>
+</form>
+</body>
+</html>
