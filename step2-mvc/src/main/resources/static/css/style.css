@@ -1,0 +1,5 @@
+/* 모든 화면에 공통으로 쓰는 간단한 스타일 */
+body { font-family: -apple-system, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; line-height: 1.6; }
+form { display: grid; gap: 8px; }
+input, textarea, button { font: inherit; padding: 6px 8px; }
+nav a { margin-right: 12px; }
