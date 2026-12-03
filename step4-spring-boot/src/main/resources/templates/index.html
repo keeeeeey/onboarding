@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>온보딩 게시판</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1>온보딩 게시판 (단계 4 · Spring Boot)</h1>
+<!-- th:text: Thymeleaf가 모델 값으로 태그 내용을 바꾼다 (HTML 이스케이프 포함). 단계 2의 ${loginMessage} 치환과 같은 역할 -->
+<p th:text="${loginMessage}">로그인 상태</p>
+<nav>
+    <a href="/users/signup">회원가입</a>
+    <a href="/login">로그인</a>
+    <a href="/users/me">내 정보(JSON)</a>
+    <a href="/articles">글 목록(JSON)</a>
+    <a href="/articles/new">글쓰기</a>
+</nav>
+<form method="post" action="/logout" style="margin-top:16px">
+    <button type="submit">로그아웃</button>
+</form>
+</body>
+</html>
